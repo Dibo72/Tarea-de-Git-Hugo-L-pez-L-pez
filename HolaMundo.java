@@ -1,5 +1,6 @@
-public class HellowWorld{
-public static void(String[] args){
-System.out.println("Hellow world!!!");
+
+public class HolaMundo{
+public static void main(String[] args){
+System.out.println("Hola Mundo!!!");
 }
 }
