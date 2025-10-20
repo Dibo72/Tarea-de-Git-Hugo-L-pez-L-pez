@@ -1,5 +1,5 @@
-public class Hellow world{
+public class HellowWorld{
 public static void(String[] args){
-System.out.println("Hola Mundp!");
+System.out.println("Hellow world!!!");
 }
 }
